@@ -1,0 +1,34 @@
+/* .form {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    align-items: center;
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: smaller;
+    font-weight: lighter;
+}
+
+button {
+    background-color: green;
+} */
+
+body {
+    background-color: pink;
+}
+
+@media screen (max-width:600px) {
+    body {
+        background
+    }
+}
